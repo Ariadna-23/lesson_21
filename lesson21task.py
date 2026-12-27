@@ -1,4 +1,4 @@
-class Contact: # Список контактов - основная версия"
+class Contact: # Список контактов - итоговая версия
     def __init__(self, name, phone):
         self.name = name
         self.phone = phone
