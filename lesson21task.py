@@ -1,4 +1,4 @@
-class Contact:
+class Contact: #Проект "Список контактов"
     def __init__(self, name, phone):
         self.name = name
         self.phone = phone
